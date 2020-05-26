@@ -1,1 +1,3 @@
-Welcome to the subhadeep_helpdesk_ticketing_system wiki!
+go to different wikis through slide bar in the right side.
+have a good day.
+
